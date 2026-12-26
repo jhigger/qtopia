@@ -1,5 +1,5 @@
 import "../styles/globals.css";
-import type { AppType } from "next/dist/shared/lib/utils";
+import type { AppType } from "next/app";
 import Navbar from "../components/Navbar";
 import { useRouter } from "next/router";
 
